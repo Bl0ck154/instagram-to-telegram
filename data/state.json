@@ -206,8 +206,8 @@
       "skipped": 0
     },
     "2026-12-04": {
-      "checks": 1,
-      "estimated_apify_results": 12,
+      "checks": 2,
+      "estimated_apify_results": 18,
       "fetched": 6,
       "skipped": 0
     }
@@ -226,7 +226,7 @@
       "apify": 924
     },
     "2026-11-26": {
-      "apify": 156
+      "apify": 162
     }
   }
 }
