@@ -209,7 +209,7 @@
     "2026-12-08": {
       "checks": 2,
       "estimated_apify_results": 24,
-      "fetched": 6,
+      "fetched": 12,
       "published": 1,
       "skipped": 0
     }
