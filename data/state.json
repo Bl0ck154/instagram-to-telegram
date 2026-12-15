@@ -211,7 +211,7 @@
     },
     "2026-12-15": {
       "checks": 1,
-      "estimated_apify_results": 6
+      "estimated_apify_results": 12
     }
   },
   "usage": {
@@ -228,7 +228,7 @@
       "apify": 924
     },
     "2026-11-26": {
-      "apify": 354
+      "apify": 360
     }
   }
 }
