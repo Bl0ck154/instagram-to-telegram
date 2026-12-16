@@ -26,7 +26,8 @@
         "hmac-sha256:af6ffdcc90759e3569d40d0cd9a022db318327f88bf2916aa8d93b7fe7d2b807",
         "hmac-sha256:1a6452179cb74c6ac24819bd9f993de3dccea85ec8b8c2c213f7310474ba8eb0",
         "hmac-sha256:27c73449b6166ad037bec8ef24ec5fa260078267aa1861e9d5e673d08d789d6c",
-        "hmac-sha256:d6fb2aca3640f9a766cbe684b384c3f513b4d5faf17ff77f8fc17f5a6e47b7ec"
+        "hmac-sha256:d6fb2aca3640f9a766cbe684b384c3f513b4d5faf17ff77f8fc17f5a6e47b7ec",
+        "hmac-sha256:48b210c62e1df0da24172165ccac7244e04735957b1627e4c30bceb4d5c1a1dd"
       ]
     }
   },
@@ -213,7 +214,8 @@
     "2026-12-16": {
       "checks": 2,
       "estimated_apify_results": 24,
-      "fetched": 6,
+      "fetched": 12,
+      "published": 1,
       "skipped": 0
     }
   },
