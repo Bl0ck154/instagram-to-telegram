@@ -36,12 +36,6 @@
     "next_account_index": 0
   },
   "stats": {
-    "2026-11-21": {
-      "checks": 2,
-      "estimated_apify_results": 24,
-      "fetched": 12,
-      "skipped": 0
-    },
     "2026-11-22": {
       "checks": 2,
       "estimated_apify_results": 24,
@@ -218,6 +212,10 @@
       "estimated_apify_results": 36,
       "fetched": 18,
       "skipped": 0
+    },
+    "2026-12-21": {
+      "checks": 1,
+      "estimated_apify_results": 6
     }
   },
   "usage": {
@@ -234,7 +232,7 @@
       "apify": 924
     },
     "2026-11-26": {
-      "apify": 542
+      "apify": 548
     }
   }
 }
