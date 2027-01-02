@@ -221,8 +221,8 @@
       "skipped": 0
     },
     "2027-01-02": {
-      "checks": 1,
-      "estimated_apify_results": 12,
+      "checks": 2,
+      "estimated_apify_results": 18,
       "fetched": 6,
       "skipped": 0
     }
@@ -244,7 +244,7 @@
       "apify": 711
     },
     "2026-12-26": {
-      "apify": 205
+      "apify": 211
     }
   }
 }
